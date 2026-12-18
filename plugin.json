@@ -1,0 +1,15 @@
+{
+  "name": "screenshot",
+  "displayName": "Local Screenshot",
+  "version": "1.1.0",
+  "description": "Read-only local screenshot MCP plugin for Antigravity (macOS & Linux GNOME Wayland) so the agent can inspect on-screen windows and errors.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samuelchintex-lab/screenshot-mcp-plugin"
+  },
+  "suggestedPrompts": [
+    "截屏查看目前主屏幕上的画面与错误信息",
+    "截取所有显示器的画面帮我检查程序状态",
+    "截屏并包含鼠标光标位置"
+  ]
+}
