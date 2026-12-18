@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "screenshot": {
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/server.py"
+      ],
+      "env": {
+        "SCREENSHOT_TOKEN_FILE": "${PLUGIN_DATA}/restore_token"
+      },
+      "tools": {
+        "take_screenshot": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
